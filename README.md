@@ -178,10 +178,12 @@ Ben, geleneksel eğitim sisteminin sunduğu standart kalıpları reddederek; tek
 > *"Gelecek yüzyılın liderleri, yapay zekaya karşı yarışanlar değil; yapay zeka ile **dans etmeyi öğrenen**, onunla bütünleşen ve onu kendi zekasının bir uzantısı gibi kullananlar olacaktır."*
 ਊ瀼愠楬湧∽散瑮牥㸢 㰠畳㹢敄楳湧戠⁹猼牴湯㹧牁瑡䐠湹浡捩㱳猯牴湯㹧⼼畳㹢㰊瀯ਾ
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AI%20%26%20MACHINE%20LEARNING-7C3AED?style=for-the-badge" alt="AI & Machine Learning" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
